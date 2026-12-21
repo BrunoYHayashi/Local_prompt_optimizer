@@ -7,7 +7,7 @@ from prompt_enhancer.config import obter_api_key, obter_modelo
 from prompt_enhancer.system_prompt import SYSTEM_PROMPT
 
 def enviar_para_llm(texto: str) -> str:
-    client = genai.CLient(api_key=obter_api_key())
+    client = genai.Client(api_key=obter_api_key())
 
     resposta = client.models.generate_content(
         model=obter_modelo(),
