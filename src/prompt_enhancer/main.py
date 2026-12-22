@@ -1,5 +1,5 @@
 from prompt_enhancer.config import ConfigError
-from prompt_enhancer.prompt_processor import RespostaInvalidaError
+from prompt_enhancer.prompt_processor import RespostaInvalidaError, aprimorar_prompt
 
 def exibir_resultado(resultado:dict) -> None:
     print()
