@@ -3,7 +3,7 @@ from prompt_enhancer.prompt_processor import RespostaInvalidaError, aprimorar_pr
 
 def exibir_resultado(resultado:dict) -> None:
     print()
-    print("Análise: ", resultado["analysis"])
+    print("Análise:", resultado["analysis"])
 
     if resultado["status"] == "needs_clarification":
         print("\nPreciso de mais informações:")
