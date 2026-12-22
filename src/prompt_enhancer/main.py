@@ -14,12 +14,15 @@ def exibir_resultado(resultado:dict) -> None:
         print(resultado["improved_prompt"])
 
 def main() -> None:
+    # .strip remove espaços de quebras de linha do começo e do fim
     texto = input("Digite seu prompt: ").strip()
 
+    # string vazia
     if not texto:
         print("Entrada vazia. Digite um texto para aprimorar")
         return
 
+    # tratamento de erros
     try:
         resultado = aprimorar_prompt(texto)
     except ConfigError as erro:
